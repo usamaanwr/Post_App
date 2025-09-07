@@ -1,0 +1,317 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+:root {
+  color-scheme: light dark; /* Enables automatic dark mode support */
+  --background-light: #FFFFFF;
+  --background-dark: #2121;
+  --text-light: #333333;
+  --text-dark: #E0E0E0;
+}
+
+body {
+  background-color: var(--background-dark);
+  color: var(--text-dark);
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: var(--background-dark);
+    color: var(--text-dark);
+  }
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    color: black;
+    margin:  auto;
+    background-color: var(--background-dark);
+    padding: 10px;
+    border-radius: 10px;
+    height: 50px;
+    top: 0;
+    position: fixed;
+}
+.logo_search_bar{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.facebook_input{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFF;
+  border-radius: 20px;
+  width: 220px;
+}
+.facebook_input input{
+  border: none;
+  outline: none;
+  padding: 5px;
+  /* width: 200px; */
+  background-color: none;
+
+  
+}
+h2{
+    color: var(--text-light);
+}
+.four_button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.four_button span{
+background-color: var(--background-dark);
+  padding: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+
+}
+ .four_button span{
+     background-color: transparent;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: box-shadow 0.3s ease;
+      font-size: 12px;
+padding:5px 8px;
+cursor: pointer;
+      background-color: var(--background-light);
+}
+.icons{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.icons i {
+  color:#1877F2;
+}
+.icons span {
+  padding: 10px;
+}
+.icons  span:hover{
+  background: #FFF;
+ 
+}
+
+.post_create{
+    background-color: var(--background-dark);
+    width: 70%;
+    max-width: 100px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      margin: 100px auto;
+    
+}
+.input_feild{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+   
+}
+.input_feild input {
+    width: 100%;
+    padding: 20px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: box-shadow 0.3s ease;
+}
+::placeholder{
+    color: var(--text-light);;
+    font-weight: 600;
+    font-size: 20px;
+    font-style: italic;
+}
+.input_feild img{
+    width: 80px;
+}
+.post_create textarea {
+    width: 100%;
+  margin-top: 10px;
+    height:  300px;
+      width: 100%;
+    padding: 20px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: box-shadow 0.3s ease;
+      color: var(--text-light);
+      font-size: 23px;
+      font-weight: 600;
+}
+.post_button{
+    padding: 20px;
+    margin-top: 20px;
+          width: 100%;
+    padding: 15px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: box-shadow 0.3s ease;
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text-light);
+}
+.post_button:hover{
+    background-color: var(--background-dark);
+}
+.allbackimage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+ box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      transition: box-shadow 0.3s ease;
+    padding: 10px;
+}
+.allbackimage img{
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.delet{
+    display: flex;
+    gap: 20px;
+}
+.delet span{
+    color: var(--text-light);
+    cursor: pointer;
+    font-size: 20px;
+}
+.postCreat2{
+   background-color: var(--background-light);
+    width: 70%;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      margin: 20px auto;
+      color: var(--text-light);
+}
+
+.postCreat2 img {
+  width: 60px;
+  background-position: center;
+background-size: contain;
+}
+.comment_section{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  cursor: pointer;
+
+}
+.comment_section button{
+  font-size: 12px;
+  width: 100px;
+  border: none;
+  background-color:var(--background-dark);
+  padding: 8px 2px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.comment_section button:hover{
+  background-color: #E0E0E0;
+}
+.comment_section span{
+  padding: 4px;
+  font-size: 15px;
+}
+.userflex{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 10px;
+
+}
+
+.postCreat2 p{
+  margin-top: 10px;
+  width: 100%;
+  height: 100%;
+  color: black;
+  font-weight: 700;
+  padding: 10px;
+
+}
+.d_flex{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.d_flex h6{
+  font-size: 13px;
+  line-height: 20px;
+}
+.Multiplay span{
+font-size: 22px;
+cursor: pointer;
+}
+
+#show_comment{
+  margin-bottom: 20px;
+}
+.com_div{
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  padding: 15px;
+  border-radius: 10px;
+margin-top: 20px;
+}
+.com_div input{
+  width: 100%;
+  padding: 10px 5px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+}
+.com_div input:focus-within{
+  border: 2px solid var(--text-dark);
+}
+.com_div ::placeholder{
+  color: var(--text-light);
+  font-size: 15px;
+}
+
+.Com_content{
+  /* background-color: var(--background-dark); */
+  display: flex;
+  padding: 7px;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--text-light);
+  border-radius: 10px;
+
+}
+.Com_content img {
+  width: 25px;
+}
+.Send_icon{
+  cursor: pointer;
+  width: 20px;
+}
